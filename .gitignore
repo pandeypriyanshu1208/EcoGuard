@@ -111,3 +111,11 @@ runs/classify/runs/classify/ecoguard_classifier/weights/*
 desktop.ini
 Thumbs.db
 .DS_Store
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+runs/**/last.pt
+runs/detect/train-2/
