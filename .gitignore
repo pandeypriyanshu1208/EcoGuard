@@ -1,0 +1,113 @@
+# =========================
+# Python & Virtual Environment
+# =========================
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# Environment & Secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Database & Runtime Files
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# =========================
+# Uploads & Generated Results
+# =========================
+uploads/*
+!uploads/.gitkeep
+static/results/*
+
+# =========================
+# Datasets, Samples & Review Folders
+# =========================
+dataset/
+dataset_backup/
+classification_dataset/
+natural_for_labeling/
+natural_for_labeling_conf_backup/
+natural_images/
+natural_images_demo/
+natural_test_images/
+biodegradable_100plus_review/
+biodegradable_50plus_review/
+biodegradable_quarantine_250plus/
+biodegradable_review/
+bio_sample/
+bio_sample_50/
+cardboard_sample/
+glass_quarantine/
+glass_sample/
+metal_quarantine/
+metal_sample/
+paper_quarantine/
+paper_sample/
+plastic_quarantine/
+plastic_quarantine_old/
+plastic_sample/
+
+# =========================
+# Model Weights & Training Artifacts
+# =========================
+*.pt
+*.onnx
+*.engine
+*.torchscript
+*.cache
+
+# Ignore all training/prediction runs except the active model weights used in app.py
+runs/*
+!runs/detect/
+runs/detect/*
+!runs/detect/train-3/
+runs/detect/train-3/*
+!runs/detect/train-3/weights/
+runs/detect/train-3/weights/*
+!runs/detect/train-3/weights/best.pt
+
+!runs/classify/
+runs/classify/*
+!runs/classify/runs/
+runs/classify/runs/*
+!runs/classify/runs/classify/
+runs/classify/runs/classify/*
+!runs/classify/runs/classify/ecoguard_classifier/
+runs/classify/runs/classify/ecoguard_classifier/*
+!runs/classify/runs/classify/ecoguard_classifier/weights/
+runs/classify/runs/classify/ecoguard_classifier/weights/*
+!runs/classify/runs/classify/ecoguard_classifier/weights/best.pt
+
+# =========================
+# Logs, IDEs & OS Metadata
+# =========================
+*.log
+*.tmp
+.vscode/
+.idea/
+*.swp
+*.swo
+desktop.ini
+Thumbs.db
+.DS_Store
